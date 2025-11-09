@@ -1,0 +1,786 @@
+{
+    "id": "02dd9e14-6d6d-4eb0-aeba-8eed7f17e1ed",
+    "offsetX": -19.887988967140245,
+    "offsetY": -100.76155169345373,
+    "zoom": 120.91994514087641,
+    "gridSize": 0,
+    "layers": [
+        {
+            "id": "b888a922-4f8c-4664-8d3c-dfb0486c12af",
+            "type": "diagram-links",
+            "isSvg": true,
+            "transformed": true,
+            "models": {
+                "15ab86f3-138e-471d-9903-caeb944b103d": {
+                    "id": "15ab86f3-138e-471d-9903-caeb944b103d",
+                    "type": "triangle-link",
+                    "selected": false,
+                    "source": "dad07401-0585-4b52-b9c9-296cb04b8211",
+                    "sourcePort": "60a894bc-2a46-4fa5-acb3-47b7083ec4c7",
+                    "target": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "targetPort": "8baf6caf-1c5b-4f67-9f50-8ebdedf226ed",
+                    "points": [
+                        {
+                            "id": "a8d127f3-af8c-4536-acc2-060296f2fb9e",
+                            "type": "point",
+                            "x": 187.7500123977661,
+                            "y": 262.10001850128174
+                        },
+                        {
+                            "id": "d79e7f09-23ff-4c3a-b3c2-c0bc7f9de581",
+                            "type": "point",
+                            "x": 513.499981880188,
+                            "y": 263.10001850128174
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "42453abb-bedd-4571-81d0-5eade46fc7d2": {
+                    "id": "42453abb-bedd-4571-81d0-5eade46fc7d2",
+                    "type": "triangle-link",
+                    "selected": false,
+                    "source": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "sourcePort": "b48897de-848c-40c4-bc87-6496027b1205",
+                    "target": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                    "targetPort": "c1168c46-0a17-4060-a45a-b91e04b0ce1d",
+                    "points": [
+                        {
+                            "id": "62661195-954f-4615-aa8d-3ff4db00bc09",
+                            "type": "point",
+                            "x": 746.937481880188,
+                            "y": 263.10001850128174
+                        },
+                        {
+                            "id": "1589c9dc-03a2-4858-8a0e-b187c9f693d8",
+                            "type": "point",
+                            "x": 884.5000429153442,
+                            "y": 258.10001850128174
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "51893a19-1fae-42a6-a258-4ea952684d21": {
+                    "id": "51893a19-1fae-42a6-a258-4ea952684d21",
+                    "type": "parameter-link",
+                    "selected": false,
+                    "source": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "sourcePort": "0dd27d9b-03b1-416e-8d50-b876216c786d",
+                    "target": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                    "targetPort": "b0b56a0c-0d8e-430c-811e-b3d4de5e8c4b",
+                    "points": [
+                        {
+                            "id": "d5002135-d3ae-4b63-918c-0a0a5bbd0f1e",
+                            "type": "point",
+                            "x": 746.937481880188,
+                            "y": 306.30000019073486
+                        },
+                        {
+                            "id": "af1b6b12-558f-4904-b320-47a49a989125",
+                            "type": "point",
+                            "x": 884.5000429153442,
+                            "y": 279.69999408721924
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "77f92fc9-10d1-4e66-bc9c-1b830764526c": {
+                    "id": "77f92fc9-10d1-4e66-bc9c-1b830764526c",
+                    "type": "triangle-link",
+                    "selected": false,
+                    "source": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                    "sourcePort": "c48caaaf-3a5f-4d51-9c9a-1a5b388c5096",
+                    "target": "c6350698-84fd-48bd-806f-fa98c98823a6",
+                    "targetPort": "a8102f5e-e127-4d64-9c18-785e4e77b6c7",
+                    "points": [
+                        {
+                            "id": "0e7bb528-a932-4973-8be7-b0d4ac9ca322",
+                            "type": "point",
+                            "x": 1060.9249696731567,
+                            "y": 258.10001850128174
+                        },
+                        {
+                            "id": "1d11affd-c305-483e-aadb-3986e589d99c",
+                            "type": "point",
+                            "x": 1195.1000185012817,
+                            "y": 255.10001850128174
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "84d4eabd-177f-46ea-93c3-54918ab0a0f4": {
+                    "id": "84d4eabd-177f-46ea-93c3-54918ab0a0f4",
+                    "type": "parameter-link",
+                    "selected": false,
+                    "source": "83d7a40f-31ee-471b-820c-f0f7b42efd57",
+                    "sourcePort": "2813a4cd-5c09-4e0b-a3d8-01be89dcfe17",
+                    "target": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "targetPort": "536c0be5-ebc8-4644-92c4-0e13c70d8e79",
+                    "points": [
+                        {
+                            "id": "dd1738f0-cb5d-47da-bc91-418d9719a206",
+                            "type": "point",
+                            "x": 388.41251850128174,
+                            "y": 515.0999879837036
+                        },
+                        {
+                            "id": "d0311945-9e0f-4096-9dd0-1dc4d42c4261",
+                            "type": "point",
+                            "x": 513.499981880188,
+                            "y": 306.30000019073486
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "eb01f230-f7da-48f0-956c-c4cc37c077e3": {
+                    "id": "eb01f230-f7da-48f0-956c-c4cc37c077e3",
+                    "type": "parameter-link",
+                    "selected": false,
+                    "source": "2c6fa805-ce52-407d-bebf-24e622b5bfeb",
+                    "sourcePort": "c03406c0-d424-47f3-b5c8-6f9cc76f139b",
+                    "target": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "targetPort": "e43deb71-c03f-45a1-bb9e-2183eba7bdc0",
+                    "points": [
+                        {
+                            "id": "bcf9c99b-6b83-437c-b165-712af98700f3",
+                            "type": "point",
+                            "x": 383.28751850128174,
+                            "y": 599.0999879837036
+                        },
+                        {
+                            "id": "0662ddf4-aeb8-486d-9725-c5f28a234412",
+                            "type": "point",
+                            "x": 513.499981880188,
+                            "y": 392.70002460479736
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                },
+                "b849cb9e-3003-4250-9936-c7a2dadec163": {
+                    "id": "b849cb9e-3003-4250-9936-c7a2dadec163",
+                    "type": "parameter-link",
+                    "selected": false,
+                    "source": "9500b676-6737-4e15-b63e-43005d744220",
+                    "sourcePort": "a570342f-5249-424e-b812-be2400af11c3",
+                    "target": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "targetPort": "f0c09d5f-f7b3-4f44-aff2-998db5deb790",
+                    "points": [
+                        {
+                            "id": "2dbdedaf-ea63-45ec-99e4-ce4efb627947",
+                            "type": "point",
+                            "x": 392.374981880188,
+                            "y": 449.0999879837036
+                        },
+                        {
+                            "id": "8649c0b9-f2b6-4f2c-9ecb-b3a8774e2ef3",
+                            "type": "point",
+                            "x": 513.499981880188,
+                            "y": 284.69999408721924
+                        }
+                    ],
+                    "labels": [],
+                    "width": 3,
+                    "color": "gray",
+                    "curvyness": 50,
+                    "selectedColor": "rgb(0,192,255)"
+                }
+            }
+        },
+        {
+            "id": "e9692123-ca36-4b78-ae7c-f768e8b7e0d0",
+            "type": "diagram-nodes",
+            "isSvg": false,
+            "transformed": true,
+            "models": {
+                "dad07401-0585-4b52-b9c9-296cb04b8211": {
+                    "id": "dad07401-0585-4b52-b9c9-296cb04b8211",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "Start",
+                        "isMatch": false,
+                        "isSelectedMatch": false,
+                        "borderColor": "rgb(0,192,255)"
+                    },
+                    "x": 120,
+                    "y": 225,
+                    "ports": [
+                        {
+                            "id": "60a894bc-2a46-4fa5-acb3-47b7083ec4c7",
+                            "type": "default",
+                            "extras": {},
+                            "x": 177.45001220703125,
+                            "y": 251.80001831054688,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "dad07401-0585-4b52-b9c9-296cb04b8211",
+                            "links": [
+                                "15ab86f3-138e-471d-9903-caeb944b103d"
+                            ],
+                            "in": false,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        }
+                    ],
+                    "name": "Start",
+                    "color": "rgb(255,102,102)",
+                    "portsInOrder": [],
+                    "portsOutOrder": [
+                        "60a894bc-2a46-4fa5-acb3-47b7083ec4c7"
+                    ]
+                },
+                "c6350698-84fd-48bd-806f-fa98c98823a6": {
+                    "id": "c6350698-84fd-48bd-806f-fa98c98823a6",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "Finish",
+                        "isMatch": false,
+                        "isSelectedMatch": false
+                    },
+                    "x": 1184,
+                    "y": 218,
+                    "ports": [
+                        {
+                            "id": "a8102f5e-e127-4d64-9c18-785e4e77b6c7",
+                            "type": "default",
+                            "extras": {},
+                            "x": 1184.8000183105469,
+                            "y": 244.80001831054688,
+                            "name": "in-0",
+                            "alignment": "left",
+                            "parentNode": "c6350698-84fd-48bd-806f-fa98c98823a6",
+                            "links": [
+                                "77f92fc9-10d1-4e66-bc9c-1b830764526c"
+                            ],
+                            "in": true,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        },
+                        {
+                            "id": "495951b9-1d44-4117-a098-d33e4a1385a8",
+                            "type": "default",
+                            "extras": {},
+                            "x": 1184.8000183105469,
+                            "y": 266.3999938964844,
+                            "name": "parameter-dynalist-outputs",
+                            "alignment": "left",
+                            "parentNode": "c6350698-84fd-48bd-806f-fa98c98823a6",
+                            "links": [],
+                            "in": true,
+                            "label": "outputs",
+                            "varName": "outputs",
+                            "portType": "",
+                            "dataType": "dynalist",
+                            "dynaPortOrder": 0,
+                            "dynaPortRef": {
+                                "previous": null,
+                                "next": "9097178e-9379-46ba-a488-7d61c1554f4a"
+                            }
+                        }
+                    ],
+                    "name": "Finish",
+                    "color": "rgb(255,102,102)",
+                    "portsInOrder": [
+                        "a8102f5e-e127-4d64-9c18-785e4e77b6c7",
+                        "495951b9-1d44-4117-a098-d33e4a1385a8"
+                    ],
+                    "portsOutOrder": []
+                },
+                "9500b676-6737-4e15-b63e-43005d744220": {
+                    "id": "9500b676-6737-4e15-b63e-43005d744220",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "string",
+                        "attached": false,
+                        "isMatch": false,
+                        "isSelectedMatch": false,
+                        "borderColor": "rgb(0,192,255)"
+                    },
+                    "x": 260.3999938964844,
+                    "y": 415,
+                    "ports": [
+                        {
+                            "id": "a570342f-5249-424e-b812-be2400af11c3",
+                            "type": "default",
+                            "extras": {},
+                            "x": 382.0749816894531,
+                            "y": 438.79998779296875,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "9500b676-6737-4e15-b63e-43005d744220",
+                            "links": [
+                                "b849cb9e-3003-4250-9936-c7a2dadec163"
+                            ],
+                            "in": false,
+                            "label": "https://www.bbc.com",
+                            "varName": "https://www.bbc.com",
+                            "portType": "",
+                            "dataType": "string"
+                        }
+                    ],
+                    "name": "Literal String",
+                    "color": "lightpink",
+                    "portsInOrder": [],
+                    "portsOutOrder": [
+                        "a570342f-5249-424e-b812-be2400af11c3"
+                    ]
+                },
+                "7e4c7530-b141-4bea-ab37-fcb27dafa39e": {
+                    "id": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "library_component",
+                        "path": "xai_components/xai_crawlee/crawlee_components.py",
+                        "description": "Crawls web pages using Crawlee's PlaywrightCrawler and saves results locally.\n\ninPorts:\n- start_urls: One or more URLs to start crawling from\n- project_path: Folder to store results (default: ./crawlee_project)\n- max_requests_per_crawl: Max pages per run (default: 10)\n- headless: Run browser in headless mode (default: True)\n- export_filename: Output file name (e.g. results.json / results.csv)\n- same_domain_only: Stay within same domain (default: True)\n- max_depth: Max crawl depth (optional)\n- max_concurrency: Max concurrent requests (optional)\n\noutPorts:\n- storage_dir: Path to the run storage directory\n- results_path: Path to the exported results file",
+                        "lineNo": [
+                            {
+                                "lineno": 47,
+                                "end_lineno": 203
+                            }
+                        ],
+                        "isMatch": false,
+                        "isSelectedMatch": false,
+                        "borderColor": "rgb(0,192,255)"
+                    },
+                    "x": 502.3999938964844,
+                    "y": 226,
+                    "ports": [
+                        {
+                            "id": "8baf6caf-1c5b-4f67-9f50-8ebdedf226ed",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 252.80001831054688,
+                            "name": "in-0",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "15ab86f3-138e-471d-9903-caeb944b103d"
+                            ],
+                            "in": true,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        },
+                        {
+                            "id": "f0c09d5f-f7b3-4f44-aff2-998db5deb790",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 274.3999938964844,
+                            "name": "parameter-any-start_urls",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "b849cb9e-3003-4250-9936-c7a2dadec163"
+                            ],
+                            "in": true,
+                            "label": "start_urls",
+                            "varName": "start_urls",
+                            "portType": "",
+                            "dataType": "any"
+                        },
+                        {
+                            "id": "536c0be5-ebc8-4644-92c4-0e13c70d8e79",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 296,
+                            "name": "parameter-string-project_path",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "84d4eabd-177f-46ea-93c3-54918ab0a0f4"
+                            ],
+                            "in": true,
+                            "label": "project_path",
+                            "varName": "project_path",
+                            "portType": "",
+                            "dataType": "string"
+                        },
+                        {
+                            "id": "0eebb585-a342-4d2e-a17a-74eef757f9f7",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 317.6000061035156,
+                            "name": "parameter-int-max_requests_per_crawl",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": true,
+                            "label": "max_requests_per_crawl",
+                            "varName": "max_requests_per_crawl",
+                            "portType": "",
+                            "dataType": "int"
+                        },
+                        {
+                            "id": "9356191b-227d-46d5-8319-b9d118191205",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 339.20001220703125,
+                            "name": "parameter-boolean-headless",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": true,
+                            "label": "headless",
+                            "varName": "headless",
+                            "portType": "",
+                            "dataType": "boolean"
+                        },
+                        {
+                            "id": "b7c02fe3-c3ac-40da-a455-0cfccd6efd5d",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 360.79998779296875,
+                            "name": "parameter-string-export_filename",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": true,
+                            "label": "export_filename",
+                            "varName": "export_filename",
+                            "portType": "",
+                            "dataType": "string"
+                        },
+                        {
+                            "id": "e43deb71-c03f-45a1-bb9e-2183eba7bdc0",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 382.4000244140625,
+                            "name": "parameter-boolean-same_domain_only",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "eb01f230-f7da-48f0-956c-c4cc37c077e3"
+                            ],
+                            "in": true,
+                            "label": "same_domain_only",
+                            "varName": "same_domain_only",
+                            "portType": "",
+                            "dataType": "boolean"
+                        },
+                        {
+                            "id": "ded5f722-8b52-4cf7-8418-fa473de8e34c",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 404,
+                            "name": "parameter-int-max_depth",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": true,
+                            "label": "max_depth",
+                            "varName": "max_depth",
+                            "portType": "",
+                            "dataType": "int"
+                        },
+                        {
+                            "id": "65dd8d01-3f09-47a2-98c4-896f33dd9d66",
+                            "type": "default",
+                            "extras": {},
+                            "x": 503.1999816894531,
+                            "y": 425.60003662109375,
+                            "name": "parameter-int-max_concurrency",
+                            "alignment": "left",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": true,
+                            "label": "max_concurrency",
+                            "varName": "max_concurrency",
+                            "portType": "",
+                            "dataType": "int"
+                        },
+                        {
+                            "id": "b48897de-848c-40c4-bc87-6496027b1205",
+                            "type": "default",
+                            "extras": {},
+                            "x": 736.6374816894531,
+                            "y": 252.80001831054688,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "42453abb-bedd-4571-81d0-5eade46fc7d2"
+                            ],
+                            "in": false,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        },
+                        {
+                            "id": "4778f86d-05ac-479c-adb7-da245e7b71d1",
+                            "type": "default",
+                            "extras": {},
+                            "x": 736.6374816894531,
+                            "y": 274.3999938964844,
+                            "name": "parameter-out-string-storage_dir",
+                            "alignment": "right",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [],
+                            "in": false,
+                            "label": "storage_dir",
+                            "varName": "storage_dir",
+                            "portType": "",
+                            "dataType": "string"
+                        },
+                        {
+                            "id": "0dd27d9b-03b1-416e-8d50-b876216c786d",
+                            "type": "default",
+                            "extras": {},
+                            "x": 736.6374816894531,
+                            "y": 296,
+                            "name": "parameter-out-string-results_path",
+                            "alignment": "right",
+                            "parentNode": "7e4c7530-b141-4bea-ab37-fcb27dafa39e",
+                            "links": [
+                                "51893a19-1fae-42a6-a258-4ea952684d21"
+                            ],
+                            "in": false,
+                            "label": "results_path",
+                            "varName": "results_path",
+                            "portType": "",
+                            "dataType": "string"
+                        }
+                    ],
+                    "name": "CrawleePlaywrightFetch",
+                    "color": "rgb(192,255,0)",
+                    "portsInOrder": [
+                        "8baf6caf-1c5b-4f67-9f50-8ebdedf226ed",
+                        "f0c09d5f-f7b3-4f44-aff2-998db5deb790",
+                        "536c0be5-ebc8-4644-92c4-0e13c70d8e79",
+                        "0eebb585-a342-4d2e-a17a-74eef757f9f7",
+                        "9356191b-227d-46d5-8319-b9d118191205",
+                        "b7c02fe3-c3ac-40da-a455-0cfccd6efd5d",
+                        "e43deb71-c03f-45a1-bb9e-2183eba7bdc0",
+                        "ded5f722-8b52-4cf7-8418-fa473de8e34c",
+                        "65dd8d01-3f09-47a2-98c4-896f33dd9d66"
+                    ],
+                    "portsOutOrder": [
+                        "b48897de-848c-40c4-bc87-6496027b1205",
+                        "4778f86d-05ac-479c-adb7-da245e7b71d1",
+                        "0dd27d9b-03b1-416e-8d50-b876216c786d"
+                    ]
+                },
+                "0a320e79-9b3a-44b7-88b3-5076a697d593": {
+                    "id": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "library_component",
+                        "path": "xai_components/xai_crawlee/crawlee_components.py",
+                        "description": "Loads a Crawlee export file (JSON or JSONL) and returns parsed items.\n\ninPorts:\n- results_path: Path to the results file (JSON/JSONL only)\n\noutPorts:\n- items: Parsed list of dictionaries",
+                        "lineNo": [
+                            {
+                                "lineno": 208,
+                                "end_lineno": 263
+                            }
+                        ],
+                        "isMatch": false,
+                        "isSelectedMatch": false,
+                        "nextNode": "None"
+                    },
+                    "x": 873.3999938964844,
+                    "y": 221,
+                    "ports": [
+                        {
+                            "id": "c1168c46-0a17-4060-a45a-b91e04b0ce1d",
+                            "type": "default",
+                            "extras": {},
+                            "x": 874.2000427246094,
+                            "y": 247.80001831054688,
+                            "name": "in-0",
+                            "alignment": "left",
+                            "parentNode": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                            "links": [
+                                "42453abb-bedd-4571-81d0-5eade46fc7d2"
+                            ],
+                            "in": true,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        },
+                        {
+                            "id": "b0b56a0c-0d8e-430c-811e-b3d4de5e8c4b",
+                            "type": "default",
+                            "extras": {},
+                            "x": 874.2000427246094,
+                            "y": 269.3999938964844,
+                            "name": "parameter-string-results_path",
+                            "alignment": "left",
+                            "parentNode": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                            "links": [
+                                "51893a19-1fae-42a6-a258-4ea952684d21"
+                            ],
+                            "in": true,
+                            "label": "results_path",
+                            "varName": "results_path",
+                            "portType": "",
+                            "dataType": "string"
+                        },
+                        {
+                            "id": "c48caaaf-3a5f-4d51-9c9a-1a5b388c5096",
+                            "type": "default",
+                            "extras": {},
+                            "x": 1050.6249694824219,
+                            "y": 247.80001831054688,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                            "links": [
+                                "77f92fc9-10d1-4e66-bc9c-1b830764526c"
+                            ],
+                            "in": false,
+                            "label": "▶",
+                            "varName": "▶",
+                            "portType": "",
+                            "dataType": ""
+                        },
+                        {
+                            "id": "522232a2-1260-4241-8b71-900dabfe560b",
+                            "type": "default",
+                            "extras": {},
+                            "x": 1050.6249694824219,
+                            "y": 269.3999938964844,
+                            "name": "parameter-out-list-items",
+                            "alignment": "right",
+                            "parentNode": "0a320e79-9b3a-44b7-88b3-5076a697d593",
+                            "links": [],
+                            "in": false,
+                            "label": "items",
+                            "varName": "items",
+                            "portType": "",
+                            "dataType": "list"
+                        }
+                    ],
+                    "name": "CrawleeLoadResultsFile",
+                    "color": "rgb(0,102,204)",
+                    "portsInOrder": [
+                        "c1168c46-0a17-4060-a45a-b91e04b0ce1d",
+                        "b0b56a0c-0d8e-430c-811e-b3d4de5e8c4b"
+                    ],
+                    "portsOutOrder": [
+                        "c48caaaf-3a5f-4d51-9c9a-1a5b388c5096",
+                        "522232a2-1260-4241-8b71-900dabfe560b"
+                    ]
+                },
+                "83d7a40f-31ee-471b-820c-f0f7b42efd57": {
+                    "id": "83d7a40f-31ee-471b-820c-f0f7b42efd57",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "string",
+                        "attached": false,
+                        "isMatch": false,
+                        "isSelectedMatch": false
+                    },
+                    "x": 286.3999938964844,
+                    "y": 481,
+                    "ports": [
+                        {
+                            "id": "2813a4cd-5c09-4e0b-a3d8-01be89dcfe17",
+                            "type": "default",
+                            "extras": {},
+                            "x": 378.1125183105469,
+                            "y": 504.79998779296875,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "83d7a40f-31ee-471b-820c-f0f7b42efd57",
+                            "links": [
+                                "84d4eabd-177f-46ea-93c3-54918ab0a0f4"
+                            ],
+                            "in": false,
+                            "label": "myTest/project\n",
+                            "varName": "myTest/project\n",
+                            "portType": "",
+                            "dataType": "string"
+                        }
+                    ],
+                    "name": "Literal String",
+                    "color": "lightpink",
+                    "portsInOrder": [],
+                    "portsOutOrder": [
+                        "2813a4cd-5c09-4e0b-a3d8-01be89dcfe17"
+                    ]
+                },
+                "2c6fa805-ce52-407d-bebf-24e622b5bfeb": {
+                    "id": "2c6fa805-ce52-407d-bebf-24e622b5bfeb",
+                    "type": "custom-node",
+                    "selected": false,
+                    "extras": {
+                        "type": "boolean",
+                        "attached": false,
+                        "isMatch": false,
+                        "isSelectedMatch": false
+                    },
+                    "x": 303.3999938964844,
+                    "y": 565,
+                    "ports": [
+                        {
+                            "id": "c03406c0-d424-47f3-b5c8-6f9cc76f139b",
+                            "type": "default",
+                            "extras": {},
+                            "x": 372.9875183105469,
+                            "y": 588.7999877929688,
+                            "name": "out-0",
+                            "alignment": "right",
+                            "parentNode": "2c6fa805-ce52-407d-bebf-24e622b5bfeb",
+                            "links": [
+                                "eb01f230-f7da-48f0-956c-c4cc37c077e3"
+                            ],
+                            "in": false,
+                            "label": "True",
+                            "varName": "True",
+                            "portType": "",
+                            "dataType": "boolean"
+                        }
+                    ],
+                    "name": "Literal Boolean",
+                    "color": "red",
+                    "portsInOrder": [],
+                    "portsOutOrder": [
+                        "c03406c0-d424-47f3-b5c8-6f9cc76f139b"
+                    ]
+                }
+            }
+        }
+    ]
+}
